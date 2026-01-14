@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ thống đăng ký hộ gia đình</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        h2 {
+            text-align: center;
+        }
+        form {
+            width: 700px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 10px;
+        }
+        input, select {
+            width: 200px;
+            padding: 5px;
+        }
+        textarea {
+            width: 400px;
+            height: 60px;
+        }
+        .btn {
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>HỆ THỐNG ĐĂNG KÝ HỘ GIA ĐÌNH</h2>
+
+<form>
+    <!-- Thông tin hộ gia đình -->
+    <fieldset>
+        <legend>Thông tin hộ gia đình</legend>
+
+        <label>Mã hộ khẩu:</label>
+        <input type="text" name="maHoKhau"><br>
+
+        <label>Địa chỉ:</label>
+        <textarea name="diaChi"></textarea><br>
+
+        <label>Khu vực:</label>
+        <select name="khuVuc">
+            <option>Phường</option>
+            <option>Xã</option>
+            <option>Thị trấn</option>
+        </select>
+    </fieldset>
+
+    <!-- Thông tin chủ hộ -->
+    <fieldset>
+        <legend>Thông tin chủ hộ</legend>
+
+        <label>Họ và tên:</label>
+        <input type="text" name="hoTen"><br>
+
+        <label>Ngày sinh:</label>
+        <input type="date" name="ngaySinh"><br>
+
+        <label>Giới tính:</label>
+        <input type="radio" name="gioiTinh"> Nam
+        <input type="radio" name="gioiTinh"> Nữ<br>
+
+        <label>Số CCCD:</label>
+        <input type="text" name="cccd"><br>
+
+        <label>Nghề nghiệp:</label>
+        <input type="text" name="ngheNghiep">
+    </fieldset>
+
+    <!-- Thông tin thành viên -->
+    <fieldset>
+        <legend>Thông tin thành viên khác</legend>
+
+        <label>Số thành viên:</label>
+        <input type="number" min="1"><br>
+
+        <label>Ghi chú:</label>
+        <textarea></textarea>
+    </fieldset>
+
+    <div class="btn">
+        <button type="submit">Đăng ký</button>
+        <button type="reset">Nhập lại</button>
+    </div>
+</form>
+
+</body>
+</html>
